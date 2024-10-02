@@ -35,7 +35,7 @@ Once the devices are paired, the app will prompt you to choose what to transfer 
 
 After choosing the appropriate migration mode, proceed by clicking Start Migration.
 
-**Note**: If you don't see a particular application listed, it might be because it was skipped to avoid Device Management issues, or because Mac@IBM Data Shift doesn't yet support migration of that app.
+**Note**: If you don't see a particular application listed, it might be because it was skipped to avoid Device Management issues, or because IBM Data Shift doesn't yet support migration of that app.
 
 ## Important Reminders During Migration
 Before starting the migration, the app will notify you about the following:

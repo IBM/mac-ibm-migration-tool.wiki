@@ -1,5 +1,5 @@
 * [Home](https://github.com/IBM/mac-ibm-migration-tool/wiki)
-  * [How to use Mac@IBM Data Shift](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-To-Use-Mac@IBM-Data-Shift)
+  * [How to use IBM Data Shift](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-To-Use-IBM-Data-Shift)
   * [How to rebrand the app](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-to-rebrand-the-app)
   * [How to deploy custom settings](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings)
   * [How to deploy PPPC settings](https://github.com/IBM/mac-ibm-migration-tool/wiki/PPPC-Configuration-Profile-Deployment)

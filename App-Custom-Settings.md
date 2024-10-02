@@ -1,4 +1,4 @@
-**Mac@IBM Data Shift** provides various customizable configurations through custom user level settings.
+**IBM Data Shift** provides various customizable configurations through custom user level settings.
 
 The keys for these customizable settings are:
 

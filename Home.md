@@ -1,13 +1,13 @@
-# Welcome to the Mac@IBM Data Shift wiki!
+# Welcome to the IBM Data Shift wiki!
 In this wiki, you'll find useful information about the app, how to use it, and how to customize it for your organization or team.
 
-Follow this step-by-step process to get up to speed with deploying your customized instance of Mac@IBM Data Shift.
+Follow this step-by-step process to get up to speed with deploying your customized instance of IBM Data Shift.
 
 # 1 - Rebrand the App
 The rebranding process is straightforward. You’ll need to customize a few elements such as the app icon, app name, and a few other minor details. Follow the detailed process outlined [here](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-to-rebrand-the-app).
 
 # 2 - Customise the behaviour of the App
-Once you are familiar with the "standard" behavior of the app, as described [here](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-To-Use-Mac@IBM-Data-Shift), you can explore how to further customize it to better suit your needs.
+Once you are familiar with the "standard" behavior of the app, as described [here](https://github.com/IBM/mac-ibm-migration-tool/wiki/How-To-Use-IBM-Data-Shift), you can explore how to further customize it to better suit your needs.
 
 While the main workflow of the app (the migration process) isn’t highly customizable, the post-migration steps and startup checks certainly are.
 
@@ -24,7 +24,7 @@ These steps include:
 To enable or disable these steps, follow [this guide](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings), which explains how to deploy custom settings for the app.
 
 ## Local Path included or excluded from Migration
-Mac@IBM Data Shift offers various migration options:
+IBM Data Shift offers various migration options:
 
 * **Lite**: Only the Desktop and Documents folders are migrated.
 * **Complete**: All applications, user preferences, and the entire User folder are migrated (with the exception of the **Library** folder, where only **Application Support** and **Preferences** folders are included).
@@ -43,7 +43,7 @@ We recommend customizing these arrays if there are specific apps you want to exc
 Once everything is ready, all that’s left is to sign the app, submit it to Apple’s services for notarization, and export the result. To do this, follow [this guide](https://github.com/IBM/mac-ibm-migration-tool/wiki/Sign,-Notarise-and-Distribute-the-App), which will walk you through the process step by step.
 
 # 4 - Distribute the App
-When distributing the app, don't forget that Mac@IBM Data Shift requires full disk access on the device. We recommend deploying a PPPC profile to devices with the app installed to prevent multiple prompts for access to folders and files.
+When distributing the app, don't forget that IBM Data Shift requires full disk access on the device. We recommend deploying a PPPC profile to devices with the app installed to prevent multiple prompts for access to folders and files.
 Follow the detailed process outlined [here](https://github.com/IBM/mac-ibm-migration-tool/wiki/PPPC-Configuration-Profile-Deployment)
 
 You can also deploy a single profile that includes both the custom settings and the PPPC payload together.
