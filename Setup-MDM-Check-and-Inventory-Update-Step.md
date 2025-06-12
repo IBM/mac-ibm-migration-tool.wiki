@@ -7,4 +7,6 @@ Specifically, to recognize the MDM environment:
 
 3. **If the administrator chooses to use** `selfServicePolicy` as the `jamfReconMethod` option, they must also define the corresponding `reconPolicyID` (nr. 3 in the pic below) for that environment, and the `storePath` variable (nr. 4 in the pic below).
 
+**Those configurations are also Available as [Custom Settings deployable through a Configuration Profile](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings).**
+
 <img src="https://github.com/IBM/mac-ibm-migration-tool/blob/main/images/MDMCheck/mdm-check-1.png" alt="SystemAlert example" width="100%">
