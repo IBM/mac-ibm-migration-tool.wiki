@@ -28,13 +28,15 @@ The keys for these customizable settings are:
         * `overwrite` -> Overwrite the file already available on the destination device
     * **Default Value**: `overwrite`.
 * **excludedPathsList** 
-    * **Description**: represent a list of user's folder relative paths that needs to be excluded from the migration.
+    * **Description**: represents a list of paths that need to be excluded from the migration scope. Use `$HOMEFOLDER` tag as the base path for the user folder and `$APPFOLDER` tag as the base path for the Applications folder. By default, if the tag is missing, `$HOMEFOLDER` is automatically applied by the app.
     * **Possible values**: `[ String ]` (Array of String values)
     * **Default Value**: set in the `AppContext.swift` file in the `defaultUrlExclusionList` variable.
+    * **Example**: `["$HOMEFOLDER/Documents/SomeFile", "$APPFOLDER/SomeApp.app", "Desktop/SomeFolder"]
 * **allowedPathsList** 
-    * **Description**: represent a list of user's folder relative paths that needs to be explicitely included in the migration.
+    * **Description**: represents a list of paths that need to be explicitly included in the migration scope. Use `$HOMEFOLDER` tag as the base path for the user folder and `$APPFOLDER` tag as the base path for the Applications folder. By default, if the tag is missing, `$HOMEFOLDER` is automatically applied by the app.
     * **Possible values**: `[ String ]` (Array of String values)
     * **Default Value**: set in the `AppContext.swift` file in the `defaultExplicitAllowList` variable.
+    * **Example**: `["$HOMEFOLDER/Documents/SomeFile", "$APPFOLDER/SomeApp.app", "Desktop/SomeFolder"]
 * **excludedFileExtensions** 
     * **Description**: represent a list of file extensions that needs to be ignored and so excluded from the migration.
     * **Possible values**: `[ String ]` (Array of String values)
