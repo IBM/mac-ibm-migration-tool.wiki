@@ -13,7 +13,8 @@ This is the organisation/team name used in some of the app dialogs. Customise it
 ### 3. Changing service name reference in AppContext.swift class
 <img src="https://github.com/IBM/mac-ibm-migration-tool/blob/main/images/Rebranding/rebranding-6.png" width="80%">
 
-This is the name of the service advertised by bonjour. Customise it replacing `<Service Identifier>` string with something like `_migrator_ibm`. We suggest to include your company name in it. Do not add spaces or special characters except `_`.  
+This is the name of the service advertised by bonjour. Customise it replacing `<Service Identifier>` string with something like `_migrator_ibm`. We suggest to include your company name in it. Do not add spaces or special characters except the initial `_`. Remember to change the `Bonjour services` entry in the project Info panel to match your new service identifier, leaving the `._tcp` ending.
+<img src="https://github.com/IBM/mac-ibm-migration-tool/blob/main/images/Rebranding/rebranding-7.png" width="80%">    
 **Also Available as [Custom Settings deployable through a Configuration Profile](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings).**
 
 ### 4. Changing application icons
