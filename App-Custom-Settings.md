@@ -96,17 +96,17 @@ To configure these settings via a configuration profile, simply define the value
     <string>overwrite</string>
     <key>excludedPathsList</key>
     <array>
-        <string>/some/path/1</string>
-        <string>/some/path/2</string>
-        <string>/some/path/3</string>
-        <string>/some/path/4</string>
+        <string>$HOMEFOLDER/some/path/1</string>
+        <string>$APPFOLDER/some/path/2</string>
+        <string>some/path/3</string>
+        <string>some/path/4</string>
     </array>
     <key>allowedPathsList</key>
     <array>
-        <string>/some/path/1</string>
-        <string>/some/path/2</string>
-        <string>/some/path/3</string>
-        <string>/some/path/4</string>
+        <string>$HOMEFOLDER/some/path/1</string>
+        <string>$APPFOLDER/some/path/2</string>
+        <string>some/path/3</string>
+        <string>some/path/4</string>
     </array>
     <key>excludedFileExtensions</key>
     <array>
