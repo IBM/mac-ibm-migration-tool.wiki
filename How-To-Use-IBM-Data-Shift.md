@@ -75,3 +75,6 @@ On the new device, a few additional steps are required:
 * **Use Thunderbolt Connection**: For faster and more reliable migration, especially in busy environments, a Thunderbolt cable is recommended.
 * **Monitor Devices**: Ensure both devices remain connected to the same network source of when the connection was established.
 * **Double-Check Migrated Files**: We strongly recommend double-checking all your migrated files to ensure their integrity and avoid any potential issues caused by file corruption.
+
+## Be Aware Of
+* The app requires the current user to be a local admin on the device in order to migrate applications. There is already an open feature request to allow standard users to perform a complete migrations ([#27](https://github.com/IBM/mac-ibm-migration-tool/issues/27)).
