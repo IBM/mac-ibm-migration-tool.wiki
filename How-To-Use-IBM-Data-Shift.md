@@ -77,4 +77,4 @@ On the new device, a few additional steps are required:
 * **Double-Check Migrated Files**: We strongly recommend double-checking all your migrated files to ensure their integrity and avoid any potential issues caused by file corruption.
 
 ## Please Note
-* The app requires the current user to be a local admin on the device in order to migrate applications. There is already an open feature request to allow standard users to perform a complete migrations ([#27](https://github.com/IBM/mac-ibm-migration-tool/issues/27)).
+* The app requires the current user to be a local admin on the device in order to migrate applications. There is already an open feature request to allow standard users to perform a complete migration ([#27](https://github.com/IBM/mac-ibm-migration-tool/issues/27)).
