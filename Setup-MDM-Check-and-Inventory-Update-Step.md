@@ -1,4 +1,4 @@
-At startup, IBM Data Shift can perform a background check to verify if the device is enrolled in a recognized MDM program. To enable this check, the administrator must first set the custom setting key `skipMDMCheck` to `false` as described on [this page](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings). Additionally, some variables in the `AppContext.swift` file need to be customized before proceeding with the project's archive process.
+At startup, IBM Data Shift can perform a background check to verify if the device is enrolled in a recognized MDM program. To enable this check, the administrator must first set the custom setting key `skipMDMCheck` to `false` as described on [this page](../wiki/App-Custom-Settings). Additionally, some variables in the `AppContext.swift` file need to be customized before proceeding with the project's archive process.
 
 Specifically, to recognize the MDM environment:
 1. The administrator must define a new `ManagedEnvironment` object within the `mdmEnvironments` array in the `AppContext.swift` file. Each environment must include a `name` (nr. 1 in the pic below) and a `ServerURL` (nr. 2 in the pic below). The ServerURL is used to identify the environment by matching it with the ServerURL of the detected MDM profile installed on the device.
@@ -7,6 +7,6 @@ Specifically, to recognize the MDM environment:
 
 3. **If the administrator chooses to use** `selfServicePolicy` as the `jamfReconMethod` option, they must also define the corresponding `reconPolicyID` (nr. 3 in the pic below) for that environment, and the `storePath` variable (nr. 4 in the pic below).
 
-**Those configurations are also Available as [Custom Settings deployable through a Configuration Profile](https://github.com/IBM/mac-ibm-migration-tool/wiki/App-Custom-Settings).**
+**Those configurations are also Available as [Custom Settings deployable through a Configuration Profile](../wiki/App-Custom-Settings).**
 
-<img src="https://github.com/IBM/mac-ibm-migration-tool/blob/main/images/MDMCheck/mdm-check-1.png" alt="SystemAlert example" width="100%">
+<img src="images/MDMCheck/mdm-check-1.png" alt="MDM Check Example" width="100%">

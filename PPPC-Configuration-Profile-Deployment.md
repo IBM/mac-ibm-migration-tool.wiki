@@ -9,7 +9,7 @@ Specifically, the app needs access to the following permissions:
 
 Below is an example:
 
-<img src="https://github.com/IBM/mac-ibm-migration-tool/blob/dev/images/PPPC.png" alt="SystemAlert example" width="80%">
+<img src="images/PPPC.png" alt="PPPC Example" width="80%">
   
 The Code Requirement field varies based on the certificate used to sign the app. To obtain this value, run `codesign -dr - /path/to/Application.app` on your version of IBM Data Shift and copy everything after `designated => `
 
