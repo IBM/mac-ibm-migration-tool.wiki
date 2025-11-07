@@ -11,10 +11,14 @@ This is the organisation/team name used in some of the app dialogs. Customise it
 **Also Available as [Custom Settings deployable through a Configuration Profile](../wiki/App-Custom-Settings).**
 
 ### 3. Changing service name reference in AppContext.swift class
-<img src="images/Rebranding/rebranding-6.png" width="80%">
+<img src="images/Rebranding/rebranding-7.png" width="80%">
 
 This is the name of the service advertised by bonjour. Customise it replacing `<Service Identifier>` string with something like `_migrator_ibm`. We suggest to include your company name in it. Do not add spaces or special characters except `_`.  
 **Also Available as [Custom Settings deployable through a Configuration Profile](../wiki/App-Custom-Settings).**
+
+<img src="images/Rebranding/rebranding-8.png" width="80%">
+
+Remember to modify it als in the `Info.plist` file (leave the `.tcp` suffix).  
 
 ### 4. Changing application icons
 There are two kinds of icons in this application. App icons - used as an application icons by macOS, and `icon` used as an icon on the different pages.  
@@ -25,12 +29,18 @@ To change the App Icon, in Project Navigator select and right click folder `Shar
 Inside Finder you will see all the icons used by the app.
 
 1. To change app icon, replace all `PNG` files inside `AppIcon.appiconset` folder, with your custom icon files. The file names and resolution **must be exactly same** as the original files. For example file `16x16@2x.png` must be named `16x16@2x.png` and must have resolution 32x32 pixels.
+
 <img src="images/Rebranding/rebranding-4.png" width="80%">
 
 2. To change the default pop-up icon, in Project Navigator select `Notification Agent Popups -> Assets.xcassets`, select `icon` asset and replace the file inside with a simple drag and drop of the new one. For best result we recommend using a .pdf file.
+
 <img src="images/Rebranding/rebranding-5.png" width="80%">
 
-### 5. Runtime Customization via Configuration Profile (Alternative Approach)
+### 5. Copyright
+Update your copyright notice in the `Info.plist` file.
+<img src="images/Rebranding/rebranding-6.png" width="80%">
+
+### 6. Runtime Customization via Configuration Profile (Alternative Approach)
 
 In addition to the compile-time customizations above, many branding elements can now be configured at runtime using a configuration profile. This approach allows you to:
 - Update branding without recompiling the app
