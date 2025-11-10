@@ -1,7 +1,7 @@
 This macOS app simplifies the process of migrating files, applications, and preferences from one Mac to another. 
 The app needs to be run on both the old and new devices, and it guides users through the steps of file transfer, ensuring that key data is moved efficiently and securely.
 
-<img src="images/Destination/1.png" width="616" height="493">
+<img src="images/Destination/1.png" width="70%">
 
 ## Initial Setup
 
@@ -25,7 +25,7 @@ The list of devices will show an icon indicating the connection method—either 
 ## Device Connection
 Select your new device from the list on the old Mac and enter the pairing code displayed on the new device. Once successfully paired, the migration process can proceed.
 
-<img src="images/Source/4.png" width="616" height="493">
+<img src="images/Source/4.png" width="70%">
 
 ## Migration Options
 Once the devices are paired, the app will prompt you to choose what to transfer from the old Mac:
@@ -46,7 +46,7 @@ After choosing the appropriate migration mode, proceed by clicking Start Migrati
 This page shows a brief summary of what is going to be migrated and what won't be migrated.
 A message related to the choosen duplicate file handling option is also be displayed.
 
-<img src="images/Source/9.png" width="33%">
+<img src="images/Source/9.png" width="70%">
 
 Proceed by clicking Start Migration.
 
@@ -70,19 +70,19 @@ On the new device, a few additional steps are required:
 
 1. The app will check if you are logged into your Apple ID. If not, it will prompt you to log in (Optional).
 
-<img src="images/Destination/7.png" width="616" height="493">
+<img src="images/Destination/7.png" width="70%">
 
 2. If a Complete Migration was performed, the app will initiate a 2-minute countdown for a system reboot, which you can start earlier if desired.
 
-<img src="images/Destination/8.png" width="616" height="493">
+<img src="images/Destination/8.png" width="70%">
 
 3. After the reboot, the app will perform an automatic background update of the device’s inventory within the Mac@IBM system. 
 
-<img src="images/Destination/9.png" width="616" height="493">
+<img src="images/Destination/9.png" width="70%">
 
 4. Once this process is finished, you can close the app.
 
-<img src="images/Destination/10.png" width="616" height="493">
+<img src="images/Destination/10.png" width="70%">
 
 ## Best Practices
 * **Use Thunderbolt Connection**: For faster and more reliable migration, especially in busy environments, a Thunderbolt cable is recommended.
