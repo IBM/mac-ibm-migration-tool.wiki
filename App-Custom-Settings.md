@@ -308,6 +308,8 @@ To configure these settings via a configuration profile, simply define the value
         <string>temp_</string>
         <string>cache_</string>
     </array>
+    <key>generateReport</key>
+    <true/>
     
     <!-- User Interface Customization -->
     <key>orgName</key>
