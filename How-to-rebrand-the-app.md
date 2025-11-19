@@ -1,4 +1,4 @@
-### 1. Changing the application name and bundle identifier
+### 1. [Mandatory] Changing the application name and bundle identifier
 <img src="images/Rebranding/rebranding-1.png" width="80%">
 
 1. To change application name open the project in Xcode, in Project Navigator select "migrator" and double click on the target name (nr. 1 on picture above).  
