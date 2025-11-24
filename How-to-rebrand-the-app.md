@@ -1,8 +1,8 @@
-### 1. Changing the application name and bundle identifier
+### 1. [Mandatory] Changing the application name and bundle identifier
 <img src="images/Rebranding/rebranding-1.png" width="80%">
 
 1. To change application name open the project in Xcode, in Project Navigator select "migrator" and double click on the target name (nr. 1 on picture above).  
-2. Then change bundle identifier (nr. 2 on picture above). **Do not just leave the default bundle ID**.
+2. Then change bundle identifier (nr. 2 on picture above). **Do not just leave the default bundle ID and do not use, in any case, com.ibm.\* bundle IDs**.
 
 ### 2. Changing org name reference in AppContext.swift class
 <img src="images/Rebranding/rebranding-2.png" width="80%">
