@@ -1,7 +1,19 @@
 # Welcome to the IBM Data Shift wiki!
+
+**Current Version: 1.4.0** (Released: 2026-02-20)
+
 In this wiki, you'll find useful information about the app, how to use it, and how to customize it for your organization or team.
 
 Follow this step-by-step process to get up to speed with deploying your customized instance of IBM Data Shift.
+
+## What's New in v1.4.0
+
+- **Architecture Compatibility Checking**: Automatically detects and warns about incompatible applications (Intel vs. Apple Silicon)
+- **Regular Expression Support**: URL exclusion and allow lists now support regex patterns for advanced filtering
+- **Enhanced Welcome Screen**: Redesigned interface with actionable buttons and IBM Plex font
+- **Improved Stability**: Bug fixes for migration process reliability
+
+For complete release notes, see the [CHANGELOG](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/CHANGELOG.md).
 
 # 1 - Rebrand the App
 The rebranding process is straightforward. You’ll need to customize a few elements such as the app icon, app name, and a few other minor details. Follow the detailed process outlined [here](../wiki/How-to-rebrand-the-app).
@@ -51,6 +63,8 @@ Administrators can customize these arrays, but be aware that including large dir
 
 We recommend customizing these arrays if there are specific apps you want to exclude from migration or paths with configurations you want users to migrate.
 
+**New in v1.4.0:** These arrays now support regular expressions in path components for more flexible pattern matching. See the [custom settings guide](../wiki/App-Custom-Settings) for examples.
+
 # 3 - Archive, Sign and Notarise the App
 Once everything is ready, all that’s left is to sign the app, submit it to Apple’s services for notarization, and export the result. To do this, follow [this guide](../wiki/Sign,-Notarise-and-Distribute-the-App), which will walk you through the process step by step.
 
@@ -59,3 +73,12 @@ When distributing the app, don't forget that IBM Data Shift requires full disk a
 Follow the detailed process outlined [here](../wiki/PPPC-Configuration-Profile-Deployment)
 
 You can also deploy a single profile that includes both the custom settings and the PPPC payload together.
+
+# 5 - Learn About Security and Architecture
+
+For technical teams, security reviewers, and developers:
+
+* **[Security Architecture](../wiki/Security-Architecture)** - Comprehensive overview of security features, encryption, and compliance
+* **[Architecture Overview](../wiki/Architecture-Overview)** - Technical architecture, data flow, and system integration details
+
+These resources are essential for security assessments, compliance reviews, and understanding the technical implementation.

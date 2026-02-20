@@ -7,11 +7,11 @@ The app needs to be run on both the old and new devices, and it guides users thr
 
 **Note:** Depending on your organization's configuration, you may be required to accept Terms and Conditions before proceeding. If configured, you'll see an acceptance screen before the device selection step.
 
-Launch the app on both devices and choose whether the device is the old (source) or new (destination) Mac. Each device needs to be properly configured for its role in the migration process:
+Launch the app on both devices.
+
+Choose whether the device is the old (source) or new (destination) Mac. Each device needs to be properly configured for its role in the migration process:
 * Old Device: This Mac contains the data that you want to transfer.
 * New Device: This Mac will receive the data.
-
-<img src="images/Destination/2.png" width="50%" /><img src="images/Source/2.png" width="50%" /> 
 
 ## Device Pairing
 * On the new device, the app will display a unique pairing code.
@@ -34,12 +34,25 @@ Once the devices are paired, the app will prompt you to choose what to transfer 
 2. **Complete Migration**: Transfers all user data, applications, and preferences, providing a full migration experience.
 3. **Advanced Mode**: For users who need more control, this option allows manual selection of specific folders and applications to migrate. In this mode, user preferences and "Application Support" data for the selected apps will not be migrated.
 
-<img src="images/Source/5.png" width="33%"><img src="images/Source/6.png" width="33%"><img src="images/Source/7.png" width="33%">
+<img src="images/Source/5.png" width="50%"><img src="images/Source/14.png" width="50%">
+
+<img src="images/Source/6.png" width="50%"><img src="images/Source/7.png" width="50%">
 
 After choosing the appropriate migration mode, proceed by clicking Start Migration/Continue.
 
-**Note**: 
-* If you don't see a particular application listed, it might be because it was skipped to avoid Device Management issues, or because Mac@IBM Data Shift doesn't yet support migration of that app.
+### Architecture Compatibility Check (New in v1.4.0)
+
+During the migration setup, IBM Data Shift automatically analyzes applications to determine their architecture compatibility with the destination device (Intel vs. Apple Silicon).
+
+When incompatible applications are detected, you'll be presented with options to:
+- **Ignore**: Skip the incompatible applications entirely
+- **Review**: See a detailed list of incompatible applications before deciding
+- **Migrate Anyway**: Transfer the applications despite compatibility warnings
+
+This feature helps prevent issues with applications that may not run properly on the destination Mac's architecture.
+
+**Note**:
+* If you don't see a particular application listed, it might be because it was skipped to avoid Device Management issues, or because IBM Data Shift doesn't yet support migration of that app.
 * Depending on your organization's configuration, the migration summary/recap page may be skipped, and the migration will start immediately after you click "Start Migration".
 
 ## Migration Summary (Optional)

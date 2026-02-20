@@ -68,19 +68,21 @@
     * **Default Value**: `/Desktop/Migration.Backup` or the value set in the `AppContext.swift` file in the `fallbackBackupPath` variable if defined.
 
 * **excludedPathsList**
-    * **Description**: represent a list of user's folder relative paths that needs to be excluded from the migration. Supports dynamic flags like `$HOMEFOLDER` and `$APPFOLDER` for flexible path definitions.
-    * **Possible values**: `[ String ]` (Array of String values)
+    * **Description**: represent a list of user's folder relative paths that needs to be excluded from the migration. Supports dynamic flags like `$HOMEFOLDER` and `$APPFOLDER` for flexible path definitions. **New in v1.4.0:** Path components now support regular expressions for pattern matching.
+    * **Possible values**: `[ String ]` (Array of String values, supports regex patterns)
     * **Supported Flags**:
         * `$HOMEFOLDER` - Expands to the user's home directory
         * `$APPFOLDER` - Expands to the application's folder path
+    * **Regex Support**: Use standard regex patterns in path components (e.g., `/Documents/.*\.tmp$` to exclude all .tmp files in Documents)
     * **Default Value**: set in the `AppContext.swift` file in the `defaultUrlExclusionList` variable.
 
 * **allowedPathsList**
-    * **Description**: represent a list of user's folder relative paths that needs to be explicitely included in the migration. Supports dynamic flags like `$HOMEFOLDER` and `$APPFOLDER` for flexible path definitions.
-    * **Possible values**: `[ String ]` (Array of String values)
+    * **Description**: represent a list of user's folder relative paths that needs to be explicitly included in the migration. Supports dynamic flags like `$HOMEFOLDER` and `$APPFOLDER` for flexible path definitions. **New in v1.4.0:** Path components now support regular expressions for pattern matching.
+    * **Possible values**: `[ String ]` (Array of String values, supports regex patterns)
     * **Supported Flags**:
         * `$HOMEFOLDER` - Expands to the user's home directory
         * `$APPFOLDER` - Expands to the application's folder path
+    * **Regex Support**: Use standard regex patterns in path components for fine-grained control
     * **Default Value**: set in the `AppContext.swift` file in the `defaultExplicitAllowList` variable.
 
 * **excludedFileExtensions** 
@@ -107,9 +109,16 @@
 ### Feature Specific Customization
 
 * **generateReport**
-    * **Description**: Flag that specifies whether the app should generate a migration report on the desktop of the source device.
+    * **Description**: Flag that specifies whether the app should generate a comprehensive migration report on the desktop of the source device. The report includes details about migrated files, skipped items, errors encountered, and migration statistics.
     * **Possible values**: `true` / `false`
     * **Default Value**: `false`
+    * **Report Location**: Desktop of the source device (filename: `MigrationReport_[timestamp].txt`)
+    * **Report Contents**:
+        - Migration summary (total files, size, duration)
+        - List of successfully migrated items
+        - List of skipped or excluded items
+        - Any errors or warnings encountered
+        - Architecture compatibility information (v1.4.0+)
 
 ### User Interface Customization
 
@@ -291,12 +300,17 @@ To configure these settings via a configuration profile, simply define the value
         <string>/some/path/2</string>
         <string>$HOMEFOLDER/Downloads</string>
         <string>$APPFOLDER/SomeApp.app</string>
+        <!-- Example with regex patterns (v1.4.0+) -->
+        <string>$HOMEFOLDER/Downloads/.*\.tmp$</string>
+        <string>$HOMEFOLDER/Library/Caches/.*</string>
     </array>
     <key>allowedPathsList</key>
     <array>
         <string>/Library/Application Support/SomeApp</string>
         <string>/Library/Preferences/com.example.plist</string>
         <string>$HOMEFOLDER/Library/ImportantFiles</string>
+        <!-- Example with regex patterns (v1.4.0+) -->
+        <string>$HOMEFOLDER/Documents/.*\.important$</string>
     </array>
     <key>excludedFileExtensions</key>
     <array>
