@@ -301,16 +301,13 @@ To configure these settings via a configuration profile, simply define the value
         <string>$HOMEFOLDER/Downloads</string>
         <string>$APPFOLDER/SomeApp.app</string>
         <!-- Example with regex patterns (v1.4.0+) -->
-        <string>$HOMEFOLDER/Downloads/.*\.tmp$</string>
-        <string>$HOMEFOLDER/Library/Caches/.*</string>
+        <string>$APPFOLDER/.+ Creator Studio\.app</string>
     </array>
     <key>allowedPathsList</key>
     <array>
         <string>/Library/Application Support/SomeApp</string>
         <string>/Library/Preferences/com.example.plist</string>
         <string>$HOMEFOLDER/Library/ImportantFiles</string>
-        <!-- Example with regex patterns (v1.4.0+) -->
-        <string>$HOMEFOLDER/Documents/.*\.important$</string>
     </array>
     <key>excludedFileExtensions</key>
     <array>
