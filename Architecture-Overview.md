@@ -354,10 +354,10 @@ For detailed distribution instructions, see [Sign, Notarize and Distribute the A
 
 For developers and contributors:
 
-- [CONTRIBUTING.md](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/CONTRIBUTING.md) - Contribution guidelines
-- [MAINTAINERS.md](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/MAINTAINERS.md) - Project maintainers
-- [CHANGELOG.md](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/CHANGELOG.md) - Version history
-- [Architecture Diagram](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/docs/architecture-diagram.md) - Detailed ASCII diagram
+- [CONTRIBUTING.md](https://github.com/IBM/mac-ibm-migration-tool/blob/main/CONTRIBUTING.md) - Contribution guidelines
+- [MAINTAINERS.md](https://github.com/IBM/mac-ibm-migration-tool/blob/main/MAINTAINERS.md) - Project maintainers
+- [CHANGELOG.md](https://github.com/IBM/mac-ibm-migration-tool/blob/main/CHANGELOG.md) - Version history
+- [Architecture Diagram](https://github.com/IBM/mac-ibm-migration-tool/blob/main/docs/architecture-diagram.md) - Detailed ASCII diagram
 
 ---
 
