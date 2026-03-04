@@ -205,7 +205,7 @@ Logs can be accessed via Console.app for security audits and troubleshooting.
 If you discover a security vulnerability in IBM Data Shift, please report it responsibly:
 
 1. **Do not** disclose the vulnerability publicly
-2. Contact the project maintainers (see [MAINTAINERS.md](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/MAINTAINERS.md))
+2. Contact the project maintainers (see [MAINTAINERS.md](https://github.com/IBM/mac-ibm-migration-tool/blob/main/MAINTAINERS.md))
 3. Provide detailed information about the vulnerability
 4. Allow reasonable time for a fix to be developed and deployed
 
@@ -215,8 +215,8 @@ If you discover a security vulnerability in IBM Data Shift, please report it res
 
 For detailed technical security documentation, including code references and implementation details, see:
 
-- [SECURITY.md](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/docs/SECURITY.md) - Comprehensive technical security documentation
-- [Architecture Diagram](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/docs/architecture-diagram.md) - System architecture overview
+- [SECURITY.md](https://github.com/IBM/mac-ibm-migration-tool/blob/main/docs/SECURITY.md) - Comprehensive technical security documentation
+- [Architecture Diagram](https://github.com/IBM/mac-ibm-migration-tool/blob/main/docs/architecture-diagram.md) - System architecture overview
 
 ---
 
