@@ -13,7 +13,7 @@ Follow this step-by-step process to get up to speed with deploying your customiz
 - **Enhanced Welcome Screen**: Redesigned interface with actionable buttons and IBM Plex font
 - **Improved Stability**: Bug fixes for migration process reliability
 
-For complete release notes, see the [CHANGELOG](https://github.ibm.com/Mac-At-IBM/migration-tool/blob/main/CHANGELOG.md).
+For complete release notes, see the [CHANGELOG](../blob/main/CHANGELOG.md).
 
 # 1 - Rebrand the App
 The rebranding process is straightforward. You’ll need to customize a few elements such as the app icon, app name, and a few other minor details. Follow the detailed process outlined [here](../wiki/How-to-rebrand-the-app).
