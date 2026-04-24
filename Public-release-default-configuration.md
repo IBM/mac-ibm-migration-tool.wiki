@@ -1,5 +1,3 @@
-# Public Release Configuration
-
 This document outlines the default configuration of the IBM Data Shift public release binary. These settings represent how the application is configured out-of-the-box before any MDM customization.
 
 ## Default Configuration Settings
