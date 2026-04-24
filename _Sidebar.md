@@ -7,4 +7,5 @@
   * [How to sign, notarize and distribute the app](../wiki/Sign,-Notarise-and-Distribute-the-App)
   * [Security Architecture](../wiki/Security-Architecture)
   * [Architecture Overview](../wiki/Architecture-Overview)
+  * [Public Release Default Configuration](../wiki/Public-release-default-configuration)
   
