@@ -101,17 +101,14 @@ The app provides three migration modes:
 
 ### Lite Mode
 - **Included**: Desktop and Documents folders
-- **Auto-selected**: Yes
 - **Customizable**: No
 
 ### Complete Mode
 - **Included**: Entire user home folder + all applications
-- **Auto-selected**: Yes
 - **Customizable**: No
 
 ### Advanced Mode
 - **Included**: All user files and applications
-- **Auto-selected**: No
 - **Customizable**: Yes (users can select/deselect individual items)
 
 ## Customization
