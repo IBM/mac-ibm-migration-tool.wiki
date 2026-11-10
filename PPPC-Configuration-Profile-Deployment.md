@@ -1,3 +1,6 @@
+# Deprecated Documentation Notice: As of version 2.0.0, please refer to the project's [GitHub Pages](https://ibm.github.io/mac-ibm-migration-tool/)
+
+
 In order for **IBM Data Shift** to function properly, it requires Full Disk Access permissions, along with access to the Documents, Desktop, and Downloads folders. The best way to grant these permissions is by using a Privacy Preferences Policy Control (PPPC) payload deployed through a configuration profile.
 
 Specifically, the app needs access to the following permissions:
