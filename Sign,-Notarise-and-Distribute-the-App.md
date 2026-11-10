@@ -1,3 +1,6 @@
+# Deprecated Documentation Notice: As of version 2.0.0, please refer to the project's [GitHub Pages](https://ibm.github.io/mac-ibm-migration-tool/)
+
+
 In order to distribute the app you need to:
 * Change the app bundle identifier;
 * Archive it;
