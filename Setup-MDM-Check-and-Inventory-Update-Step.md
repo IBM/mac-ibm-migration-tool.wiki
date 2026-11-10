@@ -1,3 +1,6 @@
+# Deprecated Documentation Notice: As of version 2.0.0, please refer to the project's [GitHub Pages](https://ibm.github.io/mac-ibm-migration-tool/)
+
+
 At startup, IBM Data Shift can perform a background check to verify if the device is enrolled in a recognized MDM program. To enable this check, the administrator must first set the custom setting key `skipMDMCheck` to `false` as described on [this page](../wiki/App-Custom-Settings). Additionally, some variables in the `AppContext.swift` file need to be customized before proceeding with the project's archive process.
 
 Specifically, to recognize the MDM environment:
