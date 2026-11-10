@@ -1,3 +1,6 @@
+# Deprecated Documentation Notice: As of version 2.0.0, please refer to the project's [GitHub Pages](https://ibm.github.io/mac-ibm-migration-tool/)
+
+
 This macOS app simplifies the process of migrating files, applications, and preferences from one Mac to another. 
 The app needs to be run on both the old and new devices, and it guides users through the steps of file transfer, ensuring that key data is moved efficiently and securely.
 
